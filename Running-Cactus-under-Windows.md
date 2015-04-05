@@ -9,25 +9,32 @@ The installers are at https://cygwin.com/ - [setup-x86.exe](https://cygwin.com/s
 The installer prompts for:
 
 - Download source
-  'Install from Internet' (default) should be OK
+
+'Install from Internet' (default) should be OK
 
 - Root Directory
-  `c:\cygwin64` is OK, it can be changed, but do not choose a directory under `c:\Program Files`
+
+`c:\cygwin64` is OK, it can be changed, but do not choose a directory under `c:\Program Files`
 
 - Install for
-   'All Users' (default)
+
+'All Users' (default)
 
 - Local Package Directory
-  select an empty temporary folder - the installer will download there all the packages before installing them, they can be removed after the installation is complete
+
+Select an empty temporary folder - the installer will download there all the packages before installing them, they can be removed after the installation is complete
 
 - Internet Connection
-   'Direct Connection' (default) should be OK
+
+'Direct Connection' (default) should be OK
 
 - Download site
-  Choose something that looks near you
+
+Choose a site that looks near you
 
 - Select packages
-   Cygwin comes with a huge number of Unix utilities and languages, here you select which one to install. Make sure you select at least these ones:
+
+Cygwin comes with a huge number of Unix utilities and languages, here you select which one to install. Make sure you select at least these ones:
      curl (7.41.0-1)
      perl (5.14.4-3)
      subversion (1.8.11)
@@ -46,7 +53,8 @@ Feel free to select more stuff - e.g. you favorite editor. The Cgywin installer 
 After clicking on 'Next' the installer will download all the selected packages
 
 - Create Icons
-  Last step - select one or the other or both as you prefer
+
+Last step - select one or the other or both as you prefer
 
 ### Installing and compiling Cactus
 
