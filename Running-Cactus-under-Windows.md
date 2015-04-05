@@ -10,51 +10,59 @@ The installer prompts for:
 
 - Download source
 
-'Install from Internet' (default) should be OK
+    'Install from Internet' (default) should be OK
 
 - Root Directory
 
-`c:\cygwin64` is OK, it can be changed, but do not choose a directory under `c:\Program Files`
+    `c:\cygwin64` is OK, it can be changed, but do not choose a directory under `c:\Program Files`
 
 - Install for
 
-'All Users' (default)
+    'All Users' (default)
 
 - Local Package Directory
 
-Select an empty temporary folder - the installer will download there all the packages before installing them, they can be removed after the installation is complete
+     Select an empty temporary folder - the installer will download there all the packages before installing them, they can be removed after the installation is complete
 
 - Internet Connection
 
-'Direct Connection' (default) should be OK
+    'Direct Connection' (default) should be OK
 
 - Download site
 
-Choose a site that looks near you
+    Choose a site that looks near you
 
 - Select packages
 
-Cygwin comes with a huge number of Unix utilities and languages, here you select which one to install. Make sure you select at least these ones:
-     curl (7.41.0-1)
-     perl (5.14.4-3)
-     subversion (1.8.11)
-     git (2.1.4-1)
-     gcc-core (4.9.2-3)
-     gcc-fortran (4.9.2-3)
-     gcc-g++ (4.9.2-3)
-     make (4.1-1)
+    Cygwin comes with a huge number of Unix utilities and languages, here you select which one to install. Make sure you select at least these ones:
 
-In parenthesis the versions that have been tested, if you are using a more recent Cygwin version some of those numbers could be different - they probably still work OK
+    - curl (7.41.0-1)
 
-Note the handy 'Search' control at the top of the window - use it to find the packages
+    - perl (5.14.4-3)
 
-Feel free to select more stuff - e.g. you favorite editor. The Cgywin installer can be run multiple times to add or remove packages, so if you forgot something - or want to remove something -  just launch again the installer and add/remove packages from the list.
+    - subversion (1.8.11)
 
-After clicking on 'Next' the installer will download all the selected packages
+    - git (2.1.4-1)
+
+    - gcc-core (4.9.2-3)
+
+    - gcc-fortran (4.9.2-3)
+
+    - gcc-g++ (4.9.2-3)
+
+    - make (4.1-1)
+
+    In parenthesis the versions that have been tested, if you are using a more recent Cygwin version some of those numbers could be different - they probably still work OK
+
+    Note the handy 'Search' control at the top of the window - use it to find the packages
+
+    Feel free to select more stuff - e.g. you favorite editor. The Cgywin installer can be run multiple times to add or remove packages, so if you forgot something - or want to remove something -  just launch again the installer and add/remove packages from the list.
+
+    After clicking on 'Next' the installer will download all the selected packages
 
 - Create Icons
 
-Last step - select one or the other or both as you prefer
+    Last step - select one or the other or both as you prefer
 
 ### Installing and compiling Cactus
 
