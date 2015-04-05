@@ -2,6 +2,18 @@
 
 *_Requires at least 1 GB of free disk space._*
 
+### Short version
+
+..if you are already familiar with Catus:
+
+- Install Cygwin (see detailed instructions below)
+
+- Start the Cygwin terminal and download Cactus from within it
+
+- Replace the `Cactus/lib/make/known-architectures/cygwin` file with [this one](https://raw.githubusercontent.com/michelemottini/Cactus/master/Windows/cygwin)
+
+- Create Cactus configuration and compile them as usual from within the Cygwin terminal
+
 ### Install Cygwin. 
 
 The installers are at https://cygwin.com/ - [setup-x86.exe](https://cygwin.com/setup-x86.exe) (32 bit Windows) or [setup-x86_64.exe](https://cygwin.com/setup-x86_64.exe) (64 bit)
@@ -98,7 +110,7 @@ Use the GetComponent script to download the complete Cactus code:
 
 This will take a while. It creates a Cactus directory containing all the Cactus flesh and thorns code, makefiles, documentation, parameter files and whatnot
 
-Replace the Cactus/lib/make/known-architectures/cygwin file with [this one](https://raw.githubusercontent.com/michelemottini/Cactus/master/Windows/cygwin)
+Replace the `Cactus/lib/make/known-architectures/cygwin` file with [this one](https://raw.githubusercontent.com/michelemottini/Cactus/master/Windows/cygwin)
 
 Place in the Cactus directory [WaveToyC.th](https://raw.githubusercontent.com/michelemottini/Cactus/master/Windows/WaveToyC.th) file.
 
