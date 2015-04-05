@@ -4,29 +4,29 @@
 
 ### Install Cygwin. 
 
-The installers are at https://cygwin.com/ - setup-x86.exe (32 bit Windows) or setup-x86_64.exe (64 bit)
+The installers are at https://cygwin.com/ - [setup-x86.exe](https://cygwin.com/setup-x86.exe) (32 bit Windows) or [setup-x86_64.exe](https://cygwin.com/setup-x86_64.exe) (64 bit)
 
 The installer prompts for:
 
-Download source
+- Download source
   'Install from Internet' (default) should be OK
 
-Root Directory
-  'c:\cygwin64' is OK, it can be changed, but do not choose a directory under 'c:\Program Files'
+- Root Directory
+  `c:\cygwin64` is OK, it can be changed, but do not choose a directory under `c:\Program Files`
 
-Install for
+- Install for
    'All Users' (default)
 
-Local Package Directory
-   select an empty temporary folder - the installer will download there all the packages before installing them, they can be removed after the installation is complete
+- Local Package Directory
+  select an empty temporary folder - the installer will download there all the packages before installing them, they can be removed after the installation is complete
 
-Internet Connection
+- Internet Connection
    'Direct Connection' (default) should be OK
 
-Download site
-   Choose something that looks near you
+- Download site
+  Choose something that looks near you
 
-Select packages
+- Select packages
    Cygwin comes with a huge number of Unix utilities and languages, here you select which one to install. Make sure you select at least these ones:
      curl (7.41.0-1)
      perl (5.14.4-3)
@@ -41,11 +41,11 @@ In parenthesis the versions that have been tested, if you are using a more recen
 
 Note the handy 'Search' control at the top of the window - use it to find the packages
 
-Feel free to select more stuff - e.g. you favourite editor. The Cgywin installer can be run multiple times to add or remove packages, so if you forgot something - or want to remove something -  just launch again the installer and add/remove packages from the list.
+Feel free to select more stuff - e.g. you favorite editor. The Cgywin installer can be run multiple times to add or remove packages, so if you forgot something - or want to remove something -  just launch again the installer and add/remove packages from the list.
 
 After clicking on 'Next' the installer will download all the selected packages
 
-Create Icons
+- Create Icons
   Last step - select one or the other or both as you prefer
 
 ### Installing and compiling Cactus
